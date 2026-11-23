@@ -7,7 +7,7 @@
 import "./style.css";
 
 import { Channel } from "@nightcord/discord-types";
-import { Devs, NightcordDevs } from "@utils/constants";
+import { Devs } from "@utils/constants";
 import definePlugin from "@utils/types";
 import { GuildStore, React, SelectedGuildStore } from "@webpack/common";
 import { JSX } from "react";
@@ -33,7 +33,7 @@ export default definePlugin({
     name: "ChannelBadges",
     description: "Adds badges to channels based on their type",
     tags: ["Appearance", "Customisation", "Servers"],
-    authors: [NightcordDevs.creations, Devs.thororen],
+    authors: [Devs.creations, Devs.thororen],
     settings,
     patches: [
         // TY TypingIndicator

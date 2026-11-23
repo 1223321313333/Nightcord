@@ -22,7 +22,7 @@ export default definePlugin({
     dependencies: ["MessageAccessoriesAPI"],
     authors: [
         Devs.thororen,
-        NightcordDevs.nyx,
+        Devs.nyx,
         NightcordDevs.Naibuu,
     ],
     required: true,

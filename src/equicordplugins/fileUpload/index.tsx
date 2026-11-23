@@ -411,7 +411,7 @@ export default definePlugin({
     name: "FileUpload",
     description: "Upload files to hosting services like Zipline, Nest, S3, and WebDAV",
     tags: ["Media"],
-    authors: [NightcordDevs.creations, NightcordDevs.keircn, Devs.ScattrdBlade],
+    authors: [Devs.creations, NightcordDevs.keircn, Devs.ScattrdBlade],
     settings,
     patches: [
         {

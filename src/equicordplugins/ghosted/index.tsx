@@ -141,7 +141,7 @@ export default definePlugin({
     name: "Ghosted",
     description: "A cute ghost will appear if you don't answer their DMs",
     tags: ["Chat", "Utility"],
-    authors: [NightcordDevs.vei, Devs.sadan, NightcordDevs.justjxke, NightcordDevs.iamme],
+    authors: [NightcordDevs.vei, Devs.sadan, NightcordDevs.justjxke, Devs.iamme],
     settings,
     dependencies: ["AudioPlayerAPI", "ServerListAPI"],
     contextMenus: {

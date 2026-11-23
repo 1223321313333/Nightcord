@@ -166,6 +166,12 @@ const settings = definePluginSettings({
         restartNeeded: true,
         default: false,
     },
+    removeChannelSuggestions: {
+        type: OptionType.BOOLEAN,
+        description: "Removes the Suggested channels category from the server sidebar",
+        restartNeeded: true,
+        default: false,
+    },
     showAllBadges: {
         type: OptionType.BOOLEAN,
         description: "Shows every profile badge instead of collapsing the rest behind +n",
@@ -199,10 +205,10 @@ export default definePlugin({
     dependencies: ["CommandsAPI", "HeaderBarAPI"],
     authors: [
         Devs.thororen,
-        NightcordDevs.nyx,
+        Devs.nyx,
         NightcordDevs.Naibuu,
         NightcordDevs.keircn,
-        NightcordDevs.SerStars,
+        Devs.SerStars,
         NightcordDevs.mart,
         NightcordDevs.omaw,
         Devs.Samwich,
@@ -211,7 +217,8 @@ export default definePlugin({
         NightcordDevs.secp192k1,
         NightcordDevs.tie,
         NightcordDevs.itzmeshadow999,
-        NightcordDevs.luqenov
+        NightcordDevs.luqenov,
+        NightcordDevs.lethied
     ],
     settings,
     contextMenus: {
@@ -370,6 +377,14 @@ export default definePlugin({
                 replace: ",enabled:!1"
             },
             predicate: () => settings.store.noOnboarding
+        },
+        {
+            find: '"placeholder-channel-id"',
+            replacement: {
+                match: /let\{selectedChannel:\i,activeJoinedRelevantThreads:\i\}.{0,30}\.GUILD_DIRECTORY\|\|/,
+                replace: "return false;$&"
+            },
+            predicate: () => settings.store.removeChannelSuggestions
         },
         {
             find: "UserProfileBadgeListRows",
