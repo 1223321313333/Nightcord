@@ -117,6 +117,7 @@ async function loadAllBadges(noCache = false) {
 
     DonorBadges = vencordBadges;
     NightcordDonorBadges = equicordBadges;
+    DirectoryBadges = {};
 }
 
 let intervalId: any;
