@@ -4,8 +4,9 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
+import { ConfirmModal } from "@components/ConfirmModal";
 import { ConfirmModalProps } from "@nightcord/discord-types";
-import { ConfirmModal, openModal } from "@webpack/common";
+import { openModal } from "@webpack/common";
 
 import { relaunch } from "./native";
 

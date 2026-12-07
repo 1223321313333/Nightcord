@@ -48,6 +48,14 @@ export default definePlugin({
                 replace: (_, cmd, args, ctx) => `,Nightcord.Api.Commands._handleCommand(${cmd}, ${args}, ${ctx})`
             }
         },
+        // cancel sending if a Nightcord command returns null
+        {
+            find: ".handleSendMessage,onResize:",
+            replacement: {
+                match: /if\((\i)\.inputType!==\i\.\i\.BUILT_IN_TEXT\)return [^;]+;(?=null!=(\i)&&)/,
+                replace: "$&if($1.isNightcordCommand&&$2===null)return{shouldClear:false,shouldRefocus:true};"
+            }
+        },
         // Show plugin name instead of "Built-In"
         {
             find: "#{intl::COMMANDS_OPTIONAL_COUNT}",

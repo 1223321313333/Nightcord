@@ -17,11 +17,12 @@
 */
 
 import { ChatBarButton, ChatBarButtonFactory } from "@api/ChatButtons";
+import { ConfirmModal } from "@components/ConfirmModal";
 import { TooltipContainer } from "@components/TooltipContainer";
 import { RenderModalProps } from "@nightcord/discord-types";
 import { classes } from "@utils/misc";
 import { IconComponent } from "@utils/types";
-import { ConfirmModal, openModal, useEffect, useState } from "@webpack/common";
+import { openModal, useEffect, useState } from "@webpack/common";
 
 import { settings } from "./settings";
 import { openTranslateModal } from "./TranslateModal";
