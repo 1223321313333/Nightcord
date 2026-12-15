@@ -136,6 +136,12 @@
             }
         },
         {
+            "files": ["**/*.d.ts"],
+            "rules": {
+                "@stylistic/object-curly-spacing": "off"
+            }
+        },
+        {
             "files": [
                 "packages/discord-types/**",
 
