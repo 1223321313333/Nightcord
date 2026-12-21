@@ -37,8 +37,8 @@ export default definePlugin({
         {
             find: "#{intl::DISCODO_DISABLED}",
             replacement: {
-                match: /(?<=#{intl::DISCODO_DISABLED}.+?return)(\(.{0,150}?tutorialId:"friends-list".+?}\))(?=}function)/,
-                replace: "[$1].concat(Nightcord.Api.ServerList.renderAll(Nightcord.Api.ServerList.ServerListRenderPosition.Above))"
+                match: /(#{intl::DISCODO_DISABLED}.+?return)(\(.{0,150}?tutorialId:"friends-list".+?}\))(?=}function)/,
+                replace: "$1[$2].concat(Nightcord.Api.ServerList.renderAll(Nightcord.Api.ServerList.ServerListRenderPosition.Above))"
             }
         },
         {
