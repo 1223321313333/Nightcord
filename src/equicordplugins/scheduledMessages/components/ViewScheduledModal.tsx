@@ -6,11 +6,11 @@
 
 import { Button } from "@components/Button";
 import ErrorBoundary from "@components/ErrorBoundary";
+import { clearAllScheduledMessages, getChannelDisplayInfo, getScheduledMessages, removeScheduledMessage } from "@equicordplugins/scheduledMessages/utils";
 import { RenderModalProps } from "@nightcord/discord-types";
 import { classNameFactory } from "@utils/css";
 import { ChannelStore, closeModal, Modal, openModal, showToast, useState } from "@webpack/common";
 
-import { clearAllScheduledMessages, getChannelDisplayInfo, getScheduledMessages, removeScheduledMessage } from "../utils";
 import { CalendarIcon, TimerIcon } from "./Icons";
 
 const cl = classNameFactory("vc-scheduled-msg-");

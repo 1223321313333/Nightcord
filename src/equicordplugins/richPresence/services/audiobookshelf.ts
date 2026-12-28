@@ -4,12 +4,11 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
+import { settings } from "@equicordplugins/richPresence/settings";
+import { AbsMediaData, AbsSession } from "@equicordplugins/richPresence/types/audiobookshelf";
 import { Activity } from "@nightcord/discord-types";
 import { Logger } from "@utils/Logger";
 import { ApplicationAssetUtils, FluxDispatcher, showToast } from "@webpack/common";
-
-import { settings } from "../settings";
-import { AbsMediaData, AbsSession } from "../types/audiobookshelf";
 
 const APPLICATION_ID = "1381423044907503636";
 const SOCKET_ID = "RichPresence_ABS";

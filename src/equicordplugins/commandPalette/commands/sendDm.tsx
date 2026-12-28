@@ -4,14 +4,13 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
+import type { FormFieldOption, FormSubmitExtras, PaletteCommand } from "@equicordplugins/commandPalette/api/types";
+import { fuzzyScore } from "@equicordplugins/commandPalette/search/ranker";
+import { SendIcon } from "@equicordplugins/commandPalette/ui/icons";
 import { CloudUploadPlatform } from "@nightcord/discord-types/enums";
 import { openPrivateChannel, sendMessage } from "@utils/discord";
 import { sleep } from "@utils/misc";
 import { ChannelStore, CloudUploader, IconUtils, RelationshipStore, showToast, UserStore } from "@webpack/common";
-
-import type { FormFieldOption, FormSubmitExtras, PaletteCommand } from "../api/types";
-import { fuzzyScore } from "../search/ranker";
-import { SendIcon } from "../ui/icons";
 
 function friendOptions(query: string): FormFieldOption[] {
     const options = RelationshipStore.getFriendIDs()

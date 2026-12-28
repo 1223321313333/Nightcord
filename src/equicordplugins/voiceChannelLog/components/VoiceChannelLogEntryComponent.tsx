@@ -6,13 +6,13 @@
 
 import "./VoiceChannelLogEntryComponent.css";
 
+import { getCallStartTime } from "@equicordplugins/voiceChannelLog/logs";
+import { VoiceChannelLogEntry } from "@equicordplugins/voiceChannelLog/types";
+import { cl, downloadSound, formatElapsedTime, getEmojiUrl, playSound } from "@equicordplugins/voiceChannelLog/utils";
 import { Channel } from "@nightcord/discord-types";
 import { openUserProfile } from "@utils/discord";
 import { ApplicationStore, Clickable, closeAllModals,IconUtils, NavigationRouter, Timestamp, Tooltip, UserStore } from "@webpack/common";
 
-import { getCallStartTime } from "../logs";
-import { VoiceChannelLogEntry } from "../types";
-import { cl, downloadSound, formatElapsedTime, getEmojiUrl, playSound } from "../utils";
 import EventIcon from "./VoiceChannelLogEntryIcons";
 
 function getEventDescription(entry: VoiceChannelLogEntry): string {

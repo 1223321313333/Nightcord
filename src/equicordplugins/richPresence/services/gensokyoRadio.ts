@@ -4,13 +4,12 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
+import { settings } from "@equicordplugins/richPresence/settings";
 import { Activity } from "@nightcord/discord-types";
 import { ActivityFlags, ActivityType } from "@nightcord/discord-types/enums";
 import { Logger } from "@utils/Logger";
 import { PluginNative } from "@utils/types";
 import { ApplicationAssetUtils, FluxDispatcher } from "@webpack/common";
-
-import { settings } from "../settings";
 
 const Native = NightcordNative.pluginHelpers.RichPresence as PluginNative<typeof import("../native")>;
 const logger = new Logger("RichPresence:GensokyoRadio");
